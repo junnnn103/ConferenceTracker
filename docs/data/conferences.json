@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T03:01:27.378861+00:00",
+  "generated_at": "2026-11-23T01:25:22.130327+00:00",
   "fields": [
     {
       "id": "ML",
@@ -2327,10 +2327,10 @@
           "start": "2027-11-08",
           "end": "2027-11-12",
           "place": "Hong Kong SAR China",
-          "link": null,
+          "link": "https://2027.acmmm.org/",
           "deadlines": [],
           "primary_deadline": null,
-          "source": "official"
+          "source": "ccfddl"
         }
       ]
     },
@@ -3374,7 +3374,7 @@
           "start": "2027-10-27",
           "end": "2027-10-29",
           "place": "Vienna Austria",
-          "link": null,
+          "link": "https://uist.acm.org/2027/",
           "deadlines": [
             {
               "type": "abstract",
@@ -3398,7 +3398,7 @@
             }
           ],
           "primary_deadline": "2027-04-07T23:59:59",
-          "source": "official"
+          "source": "ccfddl"
         }
       ]
     },
@@ -3662,10 +3662,10 @@
           "start": "2027-10-11",
           "end": "2027-10-15",
           "place": "Kobe Japan",
-          "link": null,
+          "link": "https://www.ieeeismar.net/2027/",
           "deadlines": [],
           "primary_deadline": null,
-          "source": "official"
+          "source": "ccfddl"
         }
       ]
     },
