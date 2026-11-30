@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T03:00:36.561390+00:00",
+  "generated_at": "2026-11-30T03:02:05.447428+00:00",
   "fields": [
     {
       "id": "ML",
@@ -1310,12 +1310,12 @@
             },
             {
               "type": "paper",
-              "label": "Full Paper Submission Deadline",
+              "label": "Conference Paper Submission Deadline",
               "date": "2026-09-23T23:59:59",
               "source": "official",
               "evidence": {
-                "raw_text": "Full Paper Submission Deadline September 23, 2026",
-                "url": "https://2027.ieeeicassp.org/call-for-papers/"
+                "raw_text": "2027 IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP) Date: 16-21 May 2027 Location: Toronto, Canada Website: ICASSP 2027 Conference Paper Submission Deadline: 23 September 2026",
+                "url": "https://signalprocessingsociety.org/event-names/icassp"
               }
             }
           ],
@@ -2126,13 +2126,34 @@
         },
         {
           "year": 2027,
-          "date_text": "August 8-12, 2027",
+          "date_text": "8-12 August 2027",
           "start": "2027-08-08",
           "end": "2027-08-12",
-          "place": "Anaheim United States",
+          "place": "Anaheim",
           "link": "https://www.siggraph.org/",
-          "deadlines": [],
-          "primary_deadline": null,
+          "deadlines": [
+            {
+              "type": "paper",
+              "label": "Long Art Papers",
+              "date": "2027-01-19T22:00:00",
+              "source": "official",
+              "evidence": {
+                "raw_text": "Deadline Long Tue, 19 January 2027 22:00 +00:00 GMT",
+                "url": "https://s2027.siggraph.org/program/art-papers/"
+              }
+            },
+            {
+              "type": "paper",
+              "label": "Submission deadline for revised papers. Revision period ends.",
+              "date": "2027-04-21T23:59:59",
+              "source": "official",
+              "evidence": {
+                "raw_text": "21 April 2027 Submission deadline for revised papers. Revision period ends.",
+                "url": "https://s2027.siggraph.org/program/art-papers/"
+              }
+            }
+          ],
+          "primary_deadline": "2027-04-21T23:59:59",
           "source": "ai-deadlines"
         }
       ]
@@ -2326,7 +2347,7 @@
           "date_text": "8–12 November 2027",
           "start": "2027-11-08",
           "end": "2027-11-12",
-          "place": "Hong Kong SAR China",
+          "place": "AsiaWorld-Expo Hong Kong SAR China",
           "link": "https://2027.acmmm.org/",
           "deadlines": [],
           "primary_deadline": null,
@@ -3188,10 +3209,10 @@
         },
         {
           "year": 2027,
-          "date_text": "August 23-27, 2027",
+          "date_text": "August 23–27, 2027",
           "start": "2027-08-23",
           "end": "2027-08-27",
-          "place": "Honolulu O‘ahu Hawaii USA",
+          "place": "Honolulu Oâahu Hawaii US",
           "link": "https://recsys.acm.org/recsys27/",
           "deadlines": [],
           "primary_deadline": null,
@@ -3258,10 +3279,10 @@
         },
         {
           "year": 2027,
-          "date_text": "February 8-11, 2027",
+          "date_text": "8–11 February 2027",
           "start": "2027-02-08",
           "end": "2027-02-11",
-          "place": "Helsinki Finland",
+          "place": "Helsinki Congress Paasitorni",
           "link": "https://iui.hosting.acm.org/2027/",
           "deadlines": [
             {
@@ -3306,12 +3327,12 @@
             },
             {
               "type": "poster",
-              "label": "Submission Deadline: Call for Posters & Demos",
+              "label": "Posters",
               "date": "2026-11-10T23:59:59",
               "source": "official",
               "timezone": "AoE",
               "evidence": {
-                "raw_text": "Submission Deadline: November 10th, 2026",
+                "raw_text": "Important Dates (AoE) All deadlines are 11:59 P.M. Anywhere on Earth (UTC -12:00). Submission Deadline: November 10th, 2026",
                 "url": "https://iui.acm.org/2027/call-for-posters-demos/"
               }
             }
@@ -3861,7 +3882,7 @@
           "date_text": "October 16-20, 2027",
           "start": "2027-10-16",
           "end": "2027-10-20",
-          "place": "Philadelphia USA",
+          "place": "Philadelphia PA USA",
           "link": "https://cscw.acm.org/2027/",
           "deadlines": [],
           "primary_deadline": null,

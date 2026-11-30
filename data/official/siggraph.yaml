@@ -1,0 +1,27 @@
+abbr: siggraph
+editions:
+- year: 2027
+  checked: '2026-11-30'
+  edition:
+    date_text: 8-12 August 2027
+    start: '2027-08-08'
+    end: '2027-08-12'
+    place: Anaheim
+    evidence:
+      raw_text: For each accepted Art Paper, one author is required to present in-person
+        at SIGGRAPH 2027 in Anaheim, 8-12 August 2027.
+      url: https://s2027.siggraph.org/program/art-papers/
+  deadlines:
+  - type: paper
+    label: Long Art Papers
+    date: '2027-01-19 22:00:00'
+    evidence:
+      raw_text: Deadline Long Tue, 19 January 2027 22:00 +00:00 GMT
+      url: https://s2027.siggraph.org/program/art-papers/
+  - type: paper
+    label: Submission deadline for revised papers. Revision period ends.
+    date: '2027-04-21 23:59:59'
+    evidence:
+      raw_text: 21 April 2027 Submission deadline for revised papers. Revision period
+        ends.
+      url: https://s2027.siggraph.org/program/art-papers/

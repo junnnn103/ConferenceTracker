@@ -11,8 +11,8 @@ UbiComp/2027:
   access: ok
   criteria:
   - B
-  last_checked: '2026-11-09'
-  next_due: '2026-11-16'
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
     B: none
   tba: []
@@ -59,8 +59,8 @@ cikm/2027:
   access: blocked
   criteria:
   - A
-  last_checked: '2026-11-23'
-  next_due: '2026-11-30'
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
     A: blocked
   tba: []
@@ -77,8 +77,8 @@ corl/2027:
   access: blocked
   criteria:
   - A
-  last_checked: '2026-11-23'
-  next_due: '2026-11-30'
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
     A: blocked
   tba: []
@@ -86,12 +86,13 @@ cscw/2027:
   access: ok
   criteria:
   - B
-  last_checked: '2026-11-09'
-  next_due: '2026-11-16'
+  - D
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
     B: none
-  tba:
-  - edition
+    D: found
+  tba: []
 cvpr/2027:
   access: ok
   criteria:
@@ -133,8 +134,8 @@ emnlp/2027:
   access: blocked
   criteria:
   - A
-  last_checked: '2026-11-23'
-  next_due: '2026-11-30'
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
     A: blocked
   tba: []
@@ -152,21 +153,20 @@ hri/2027:
 icassp/2027:
   access: ok
   criteria:
-  - C
-  last_checked: '2026-10-12'
-  next_due: '2026-10-19'
+  - D
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
-    C: found
-  tba:
-  - Workshop Paper Submission Deadline
+    D: found
+  tba: []
 iccv/2027:
-  access: ok
+  access: blocked
   criteria:
   - B
-  last_checked: '2026-11-09'
-  next_due: '2026-11-16'
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
-    B: none
+    B: blocked
   tba: []
 icip/2027:
   access: ok
@@ -228,24 +228,26 @@ interspeech/2027:
     survey: found
   tba: []
 ismar/2027:
-  access: via_alternate
+  access: ok
   criteria:
-  - A
-  last_checked: '2026-11-14'
-  next_due: '2026-11-21'
+  - B
+  - D
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
-    A: found
+    B: tba
+    D: tba
   tba:
   - 'Papers: To be announced'
   - 'Posters & Demos: To be announced'
 iui/2027:
   access: ok
   criteria:
-  - C
-  last_checked: '2026-10-12'
-  next_due: '2026-10-19'
+  - D
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
-    C: found
+    D: tba
   tba:
   - Workshop papers deadline
 kdd/2027:
@@ -258,15 +260,16 @@ kdd/2027:
     C: tba
   tba: []
 mm/2027:
-  access: via_alternate
+  access: ok
   criteria:
-  - A
-  last_checked: '2026-11-14'
-  next_due: '2026-11-21'
+  - B
+  - D
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
-    A: found
-  tba:
-  - More information will be posted here soon.
+    B: none
+    D: found
+  tba: []
 naacl/2027:
   access: ok
   criteria:
@@ -281,13 +284,12 @@ recsys/2027:
   criteria:
   - B
   - D
-  last_checked: '2026-11-09'
-  next_due: '2026-11-16'
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
     B: none
-    D: tba
-  tba:
-  - edition
+    D: found
+  tba: []
 rss/2027:
   access: ok
   criteria:
@@ -302,13 +304,15 @@ siggraph/2027:
   criteria:
   - B
   - D
-  last_checked: '2026-11-09'
-  next_due: '2026-11-16'
+  last_checked: '2026-11-30'
+  next_due: '2026-12-07'
   results:
-    B: none
+    B: found
     D: tba
   tba:
-  - edition
+  - 'Technical Papers deadline: To Be Announced'
+  - 'Posters deadline: To Be Announced'
+  - Short Art Papers
 sigir/2027:
   access: ok
   criteria:

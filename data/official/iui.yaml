@@ -1,7 +1,17 @@
 abbr: iui
 editions:
 - year: 2027
-  checked: '2026-10-12'
+  checked: '2026-11-30'
+  edition:
+    date_text: 8–11 February 2027
+    start: '2027-02-08'
+    end: '2027-02-11'
+    place: Helsinki Congress Paasitorni
+    evidence:
+      raw_text: IUI 2027 will take place on 8–11 February 2027 at Helsinki Congress
+        Paasitorni ( www.paasitorni.fi/en ), one of Helsinki’s most distinguished
+        conference venues, located right in the heart of the city.
+      url: https://iui.hosting.acm.org/2027/
   deadlines:
   - type: notification
     label: Workshop proposal notification
@@ -25,9 +35,10 @@ editions:
       raw_text: 'Full Paper: August 20th, 2026'
       url: https://iui.acm.org/2027/call-for-papers/
   - type: poster
-    label: 'Submission Deadline: Call for Posters & Demos'
+    label: Posters
     date: '2026-11-10 23:59:59'
     timezone: AoE
     evidence:
-      raw_text: 'Submission Deadline: November 10th, 2026'
+      raw_text: 'Important Dates (AoE) All deadlines are 11:59 P.M. Anywhere on Earth
+        (UTC -12:00). Submission Deadline: November 10th, 2026'
       url: https://iui.acm.org/2027/call-for-posters-demos/
