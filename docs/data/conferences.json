@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:02:05.447428+00:00",
+  "generated_at": "2026-12-07T02:17:10.536617+00:00",
   "fields": [
     {
       "id": "ML",
@@ -3701,32 +3701,6 @@
       "homepage": "https://asia.siggraph.org/",
       "editions": [
         {
-          "year": 2025,
-          "date_text": "December 15-18, 2025",
-          "start": "2025-12-15",
-          "end": "2025-12-18",
-          "place": "Hong Kong China",
-          "link": "https://asia.siggraph.org/2025/",
-          "deadlines": [
-            {
-              "type": "abstract",
-              "label": "Registration / full paper",
-              "date": "2025-05-16T23:59:59",
-              "source": "ccfddl",
-              "timezone": "UTC-12"
-            },
-            {
-              "type": "paper",
-              "label": "Registration / full paper",
-              "date": "2025-05-23T23:59:59",
-              "source": "ccfddl",
-              "timezone": "UTC-12"
-            }
-          ],
-          "primary_deadline": "2025-05-23T23:59:59",
-          "source": "ccfddl"
-        },
-        {
           "year": 2026,
           "date_text": "December 1-4, 2026",
           "start": "2026-12-01",
@@ -3750,6 +3724,17 @@
             }
           ],
           "primary_deadline": "2026-05-12T23:59:59",
+          "source": "ccfddl"
+        },
+        {
+          "year": 2027,
+          "date_text": "November 30 - December 3, 2027",
+          "start": "2027-11-30",
+          "end": "2027-12-03",
+          "place": "Tokyo International Forum Tokyo Japan",
+          "link": "https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/",
+          "deadlines": [],
+          "primary_deadline": null,
           "source": "ccfddl"
         }
       ]
@@ -3792,9 +3777,9 @@
         },
         {
           "year": 2027,
-          "date_text": "March 9-14, 2027",
-          "start": "2027-03-09",
-          "end": "2027-03-14",
+          "date_text": "March 10-12, 2027",
+          "start": "2027-03-10",
+          "end": "2027-03-12",
           "place": "Athens Greece",
           "link": "https://2027.eacl.org/",
           "deadlines": [
